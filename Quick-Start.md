@@ -42,18 +42,3 @@ Após convidar o bot para seu servidor, teste usando o comando:
 /ping
 ```
 Se o bot responder com sua latência, a instalação foi bem-sucedida!
-
----
-
-**Instalação e Configuração (Installation-and-Configuration.md)**
-
-# Instalação e Configuração
-
-Este guia fornece instruções detalhadas para instalar e configurar o bot Discord com MongoDB.
-
-## Requisitos
-
-* Python 3.8 ou superior
-* MongoDB (local ou na nuvem)
-* Token de bot do Discord
-* Permissões adequadas no servidor Discord
